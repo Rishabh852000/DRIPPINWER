@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DRIPPINWER | SHOPPING CART</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #0e0e0e;
+            color: #ffffff;
+            font-family: 'Manrope', sans-serif;
+        }
+        .tonal-layering-via-bg-shift-no-borders {
+            border: none !important;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#0e0e0e",
+                        "tertiary-fixed": "#00e3fd",
+                        "inverse-surface": "#f9f9f9",
+                        "on-error": "#450900",
+                        "surface-bright": "#2c2c2c",
+                        "surface-container": "#191919",
+                        "surface-variant": "#262626",
+                        "secondary": "#e5e2e1",
+                        "secondary-fixed-dim": "#d6d4d3",
+                        "inverse-on-surface": "#555555",
+                        "tertiary-container": "#00e3fd",
+                        "on-primary-fixed": "#3a4a00",
+                        "on-secondary": "#525151",
+                        "secondary-fixed": "#e5e2e1",
+                        "background": "#0e0e0e",
+                        "on-tertiary-fixed-variant": "#005762",
+                        "on-tertiary-fixed": "#003840",
+                        "surface-container-highest": "#262626",
+                        "surface-container-low": "#131313",
+                        "on-surface": "#ffffff",
+                        "on-primary-container": "#4a5e00",
+                        "surface-dim": "#0e0e0e",
+                        "on-background": "#ffffff",
+                        "surface-tint": "#f3ffca",
+                        "tertiary-fixed-dim": "#00d4ec",
+                        "outline": "#757575",
+                        "surface-container-lowest": "#000000",
+                        "on-surface-variant": "#ababab",
+                        "error": "#ff7351",
+                        "on-primary": "#516700",
+                        "on-secondary-fixed": "#403f3f",
+                        "inverse-primary": "#516700",
+                        "tertiary": "#81ecff",
+                        "on-tertiary-container": "#004d57",
+                        "error-dim": "#d53d18",
+                        "outline-variant": "#484848",
+                        "primary": "#f3ffca",
+                        "primary-fixed": "#cafd00",
+                        "primary-dim": "#beee00",
+                        "tertiary-dim": "#00d4ec",
+                        "error-container": "#b92902",
+                        "on-tertiary": "#005762",
+                        "surface-container-high": "#1f1f1f",
+                        "on-secondary-fixed-variant": "#5c5b5b",
+                        "on-error-container": "#ffd2c8",
+                        "primary-container": "#cafd00",
+                        "secondary-dim": "#d6d4d3",
+                        "primary-fixed-dim": "#beee00",
+                        "on-primary-fixed-variant": "#526900",
+                        "on-secondary-container": "#d2d0cf",
+                        "secondary-container": "#474746"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Manrope"],
+                        "label": ["Space Grotesk"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center px-6 py-4 fixed top-0 w-full z-50 bg-[#0e0e0e] bg-opacity-90 backdrop-blur-md tonal-layering-via-bg-shift-no-borders">
+<div class="flex items-center gap-4">
+<button class="text-white hover:bg-[#1f1f1f] transition-colors duration-200 p-2 active:scale-95">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="text-2xl font-black tracking-tighter text-[#cafd00] font-['Space_Grotesk'] uppercase">DRIPPINWER</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="text-[#cafd00] hover:bg-[#1f1f1f] transition-colors duration-200 p-2 active:scale-95 relative">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute top-1 right-1 bg-white text-black text-[10px] font-bold px-1 min-w-[16px] h-4 flex items-center justify-center">03</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-6xl mx-auto">
+<!-- Editorial Header -->
+<div class="mb-12">
+<h1 class="font-headline font-black text-6xl md:text-8xl tracking-tighter uppercase leading-none text-white opacity-90">
+                CART <span class="text-primary-container">SYSTEM</span>
+</h1>
+<p class="font-body text-outline mt-4 max-w-md uppercase tracking-widest text-xs">Reviewing your curated selection from the underground.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Cart Items List -->
+<div class="lg:col-span-8 space-y-4">
+<!-- Product Row 1 -->
+<div class="bg-surface-container-low flex flex-col md:flex-row p-4 gap-6 group transition-all">
+<div class="w-full md:w-40 aspect-square overflow-hidden bg-surface-container-high">
+<img alt="Heavyweight Graphic Tee" class="w-full h-full object-cover grayscale contrast-125" data-alt="Close-up of a high-end black heavyweight t-shirt with aggressive neon typography, dramatic shadows in a minimalist studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3OP4rJkCmEO8SHlDoSV1a4lGEobNITa-_4uoA82gzKzKLsZ09VsVc6oVoQLtHtaOQfZRR8suxahP6xVFVY9-Vfr8bnyhc9qgvkDsoFzzqOZ7Nr5dfYcFw9XLMpxUkMxHA2yl92ihIASdDwMb3ABhDb4Y7ewtgXlm2pDBXMwljoXvb0Em7zIecF98v2JZ_a5dMx-FrvKPBXSJRU5f14O3uxR410rzuEod4rv8Sgidv96KV5x2WztD9YINpaUk-TJkiXnrH7ZJINr0"/>
+</div>
+<div class="flex-grow flex flex-col justify-between py-2">
+<div>
+<div class="flex justify-between items-start">
+<h2 class="font-headline font-bold text-2xl uppercase tracking-tight text-white">NEON VOID TEE</h2>
+<button class="text-outline hover:text-error transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<p class="font-body text-on-surface-variant text-sm uppercase mt-1">Oversized / Phantom Black / XL</p>
+</div>
+<div class="flex justify-between items-end mt-8">
+<div class="flex items-center bg-surface-container-highest">
+<button class="p-2 text-white hover:bg-surface-variant transition-colors"><span class="material-symbols-outlined text-sm">remove</span></button>
+<span class="px-4 font-headline font-bold text-primary-container">01</span>
+<button class="p-2 text-white hover:bg-surface-variant transition-colors"><span class="material-symbols-outlined text-sm">add</span></button>
+</div>
+<div class="text-right">
+<span class="font-headline font-black text-2xl text-white">$85.00</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Product Row 2 -->
+<div class="bg-surface-container-low flex flex-col md:flex-row p-4 gap-6 group transition-all">
+<div class="w-full md:w-40 aspect-square overflow-hidden bg-surface-container-high">
+<img alt="Distressed Tech Tee" class="w-full h-full object-cover grayscale contrast-125" data-alt="Premium oversized grey t-shirt with futuristic distressed details, hanging in a dimly lit brutalist architecture inspired concrete space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBC7lvj5VyVdHfT7nyXpV4LQbU_f0DYgGH_7eruyRioW8mgYhGMqCFNONKOOE1nNcKRqNnhG97LaJ4K1lu8JJQKL6N_RbQqD0sc90L9FYhHx0-zQArJ0G_cTFek3QWCtb8sUqGAZzuXJGPh9LTaLT69BEp0Ay8NBQ9Ksm87cY0Db9gmj1Qy6hoS605gI_Ig_KBqCB6yBELNgHLKvKPxKwRYCTwsj30_SXMNGEKpX7RfyhLwhi9rabG_22q3eKJR8VnGiwAHEeVEYxE"/>
+</div>
+<div class="flex-grow flex flex-col justify-between py-2">
+<div>
+<div class="flex justify-between items-start">
+<h2 class="font-headline font-bold text-2xl uppercase tracking-tight text-white">CYBER ARCHIVE TEE</h2>
+<button class="text-outline hover:text-error transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<p class="font-body text-on-surface-variant text-sm uppercase mt-1">Regular Fit / Slate Grey / L</p>
+</div>
+<div class="flex justify-between items-end mt-8">
+<div class="flex items-center bg-surface-container-highest">
+<button class="p-2 text-white hover:bg-surface-variant transition-colors"><span class="material-symbols-outlined text-sm">remove</span></button>
+<span class="px-4 font-headline font-bold text-primary-container">02</span>
+<button class="p-2 text-white hover:bg-surface-variant transition-colors"><span class="material-symbols-outlined text-sm">add</span></button>
+</div>
+<div class="text-right">
+<span class="font-headline font-black text-2xl text-white">$150.00</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Product Row 3 -->
+<div class="bg-surface-container-low flex flex-col md:flex-row p-4 gap-6 group transition-all">
+<div class="w-full md:w-40 aspect-square overflow-hidden bg-surface-container-high">
+<img alt="White Boxy Tee" class="w-full h-full object-cover contrast-110" data-alt="Architectural white boxy t-shirt with heavy cotton texture, high contrast lighting, clean urban minimalist background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDm6X7xx2pv34zboTwSsTeU78VHdUfKUv6LoWBxQPIl39oB8BYJqiAszyLEetTnywxW8ghedI4sY-pXCt5kj3W8-wAW5yojXb-cOJJKGKy-vHeP8T06zqnXDr_1s8af0yXtlYge6g3dGTcRRArOJ-hvIyxM5tvUes_w2F7gZea1tmxJoIYmXU0J07K2yCQzKjS7mMlsT_EevlxIGxS87-IkBZJRt4vCshr_T_hpNdA9IVPIoMntSrZobBVMKFoQhw7sU56B2b98wjI"/>
+</div>
+<div class="flex-grow flex flex-col justify-between py-2">
+<div>
+<div class="flex justify-between items-start">
+<h2 class="font-headline font-bold text-2xl uppercase tracking-tight text-white">BRUTALIST LOGO TEE</h2>
+<button class="text-outline hover:text-error transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<p class="font-body text-on-surface-variant text-sm uppercase mt-1">Boxy Fit / Stark White / M</p>
+</div>
+<div class="flex justify-between items-end mt-8">
+<div class="flex items-center bg-surface-container-highest">
+<button class="p-2 text-white hover:bg-surface-variant transition-colors"><span class="material-symbols-outlined text-sm">remove</span></button>
+<span class="px-4 font-headline font-bold text-primary-container">01</span>
+<button class="p-2 text-white hover:bg-surface-variant transition-colors"><span class="material-symbols-outlined text-sm">add</span></button>
+</div>
+<div class="text-right">
+<span class="font-headline font-black text-2xl text-white">$75.00</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Summary Sidebar -->
+<div class="lg:col-span-4">
+<div class="bg-surface-container p-6 space-y-6 sticky top-24">
+<h3 class="font-headline font-black text-3xl uppercase tracking-tighter">ORDER LOG</h3>
+<div class="space-y-4">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="font-body text-xs uppercase tracking-widest">Subtotal (4 items)</span>
+<span class="font-headline font-bold">$310.00</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="font-body text-xs uppercase tracking-widest">Shipment / Logistics</span>
+<span class="font-headline font-bold">$12.00</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="font-body text-xs uppercase tracking-widest">Urban Tax</span>
+<span class="font-headline font-bold">$24.80</span>
+</div>
+</div>
+<div class="h-px bg-outline-variant opacity-20"></div>
+<div class="flex justify-between items-baseline">
+<span class="font-headline font-black text-xl uppercase tracking-tighter">TOTAL AMT.</span>
+<span class="font-headline font-black text-4xl text-primary-container">$346.80</span>
+</div>
+<div class="pt-4">
+<div class="relative group">
+<input class="w-full bg-transparent border-b-2 border-outline-variant focus:border-primary-container text-white placeholder-outline focus:ring-0 px-0 py-2 transition-all font-headline font-bold uppercase tracking-widest text-sm" placeholder="PROMO CODE" type="text"/>
+</div>
+</div>
+<button class="w-full bg-primary-container text-on-primary-container font-headline font-black py-5 text-xl uppercase tracking-tighter hover:bg-[#d6ff32] transition-colors active:scale-[0.98]">
+                        INITIALIZE CHECKOUT
+                    </button>
+<div class="flex items-center gap-2 text-tertiary font-body text-[10px] uppercase tracking-[0.2em] justify-center mt-4">
+<span class="material-symbols-outlined text-xs">verified_user</span>
+                        SECURE ENCRYPTED TRANSACTION
+                    </div>
+</div>
+<!-- Promotional Ticker -->
+<div class="mt-6 bg-tertiary-container text-on-tertiary-container py-3 overflow-hidden whitespace-nowrap">
+<div class="inline-block animate-pulse">
+<span class="font-headline font-bold text-xs px-4 uppercase">NEXT DROP IN 48 HOURS /// ACCESS GRANTED FOR MEMBERS ONLY /// LIMITED QUANTITIES ///</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center h-16 bg-[#0e0e0e]">
+<a class="flex flex-col items-center justify-center text-[#484848] pt-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#484848] pt-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#484848] pt-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">favorite</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#484848] pt-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+</a>
+</nav>
+</body></html>

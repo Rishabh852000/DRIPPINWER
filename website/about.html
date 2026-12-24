@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#ffffff",
+                        "surface-container-high": "#1f1f1f",
+                        "surface-tint": "#f3ffca",
+                        "tertiary": "#81ecff",
+                        "on-secondary": "#525151",
+                        "on-secondary-fixed": "#403f3f",
+                        "surface-variant": "#262626",
+                        "on-tertiary-container": "#004d57",
+                        "tertiary-dim": "#00d4ec",
+                        "outline-variant": "#484848",
+                        "error-container": "#b92902",
+                        "surface": "#0e0e0e",
+                        "outline": "#757575",
+                        "secondary-container": "#474746",
+                        "surface-dim": "#0e0e0e",
+                        "surface-container-highest": "#262626",
+                        "error": "#ff7351",
+                        "background": "#0e0e0e",
+                        "on-error-container": "#ffd2c8",
+                        "error-dim": "#d53d18",
+                        "primary-container": "#cafd00",
+                        "inverse-primary": "#516700",
+                        "on-primary": "#516700",
+                        "surface-bright": "#2c2c2c",
+                        "tertiary-fixed": "#00e3fd",
+                        "primary-fixed-dim": "#beee00",
+                        "on-primary-fixed-variant": "#526900",
+                        "surface-container-lowest": "#000000",
+                        "primary-fixed": "#cafd00",
+                        "tertiary-fixed-dim": "#00d4ec",
+                        "on-secondary-fixed-variant": "#5c5b5b",
+                        "tertiary-container": "#00e3fd",
+                        "inverse-on-surface": "#555555",
+                        "on-primary-container": "#4a5e00",
+                        "secondary-fixed-dim": "#d6d4d3",
+                        "on-primary-fixed": "#3a4a00",
+                        "on-surface-variant": "#ababab",
+                        "on-tertiary": "#005762",
+                        "on-secondary-container": "#d2d0cf",
+                        "surface-container-low": "#131313",
+                        "surface-container": "#191919",
+                        "on-error": "#450900",
+                        "secondary-dim": "#d6d4d3",
+                        "on-tertiary-fixed-variant": "#005762",
+                        "on-tertiary-fixed": "#003840",
+                        "inverse-surface": "#f9f9f9",
+                        "on-surface": "#ffffff",
+                        "primary-dim": "#beee00",
+                        "secondary-fixed": "#e5e2e1",
+                        "primary": "#f3ffca",
+                        "secondary": "#e5e2e1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Manrope"],
+                        "label": ["Space Grotesk"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #0e0e0e;
+            color: #ffffff;
+            font-family: 'Manrope', sans-serif;
+        }
+        .text-neon { color: #cafd00; }
+        .bg-neon { background-color: #cafd00; }
+        .kerning-tight { letter-spacing: -0.04em; }
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface">
+<!-- TopAppBar -->
+<header class="bg-[#0e0e0e]/80 backdrop-blur-xl docked full-width top-0 z-50 fixed flex justify-between items-center w-full px-6 py-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#cafd00]">menu</span>
+</div>
+<div class="text-2xl font-bold tracking-tighter text-[#cafd00] font-['Space_Grotesk'] uppercase tracking-tighter">
+            DRIPPINWER
+        </div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#cafd00]">shopping_bag</span>
+</div>
+</header>
+<main class="pt-24 pb-32">
+<!-- Hero Section: Editorial Impact -->
+<section class="px-6 md:px-12 mb-24">
+<div class="editorial-grid gap-4">
+<div class="col-span-12 md:col-span-8">
+<h1 class="font-headline font-black text-6xl md:text-9xl leading-[0.9] uppercase kerning-tight mb-8">
+                        AGGRESSIVE<br/>
+<span class="text-primary-container">SOPHISTICATION</span>
+</h1>
+</div>
+<div class="col-span-12 md:col-span-4 flex flex-col justify-end pb-4">
+<p class="font-body text-on-surface-variant text-lg leading-relaxed max-w-sm">
+                        Born from the friction of tectonic urban shifts. We don't follow trends; we architect them in the shadows of the concrete jungle.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Full Bleed Lifestyle Image Placeholder -->
+<section class="w-full h-[618px] relative mb-32 overflow-hidden">
+<img class="w-full h-full object-cover grayscale brightness-75 hover:grayscale-0 transition-all duration-700" data-alt="High-fashion urban model wearing technical black streetwear in a brutalist concrete environment with high contrast noir lighting and lime accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiKRmmJGZPW0t68MnFQJRI0tD8k3FKsEA0lbGX_nP1iWXwpxn4oq8ihgvaWVJSjk6pAzf6Se-vCi2Qsi50-4ftwOT4-_dn_3s2DDNwC6CJTPtlQpCcyNwFazmn0XNO0GO4_Cgb6oCiyC9IKV80KgWIecmZ0Wb1lPu3M-evR3jwuQV2Wmds0uh-62QyuW-y1lSxM7S55bXD4OgtXlJ-9tktLqHZ35F8Q8F0JleboKbNKXuRAMuOO1yvtT6KWRZSfDfwd-00qnPqfd0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+<div class="absolute bottom-12 left-12">
+<span class="bg-primary-container text-on-primary-container font-headline font-bold px-4 py-1 text-sm tracking-widest uppercase">EST. 2024</span>
+</div>
+</section>
+<!-- Our Manifesto Section -->
+<section class="px-6 md:px-12 mb-40">
+<div class="editorial-grid gap-12">
+<div class="col-span-12 md:col-span-5">
+<h2 class="font-headline font-extrabold text-4xl md:text-6xl uppercase mb-8 border-l-4 border-primary-container pl-6">
+                        OUR<br/>MANIFESTO
+                    </h2>
+</div>
+<div class="col-span-12 md:col-span-7 space-y-12">
+<div class="bg-surface-container-low p-8 md:p-12">
+<p class="font-headline text-3xl md:text-4xl text-on-surface leading-tight mb-6 italic">
+                            "WE BELIEVE IN THE VIOLENCE OF DESIGN. THE MOMENT WHERE RAW STREET ENERGY COLLIDES WITH LUXURY PRECISION."
+                        </p>
+<div class="w-24 h-1 bg-primary-container mb-6"></div>
+<p class="font-body text-on-surface-variant text-lg leading-relaxed">
+                            DRIPPINWER is the response to a diluted culture. We curate for the individual who demands presence. Our silhouette is a weapon; our color palette is a warning. Aggressive sophistication is not a look—it is an internal state of absolute confidence in the chaos of the metropolis.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Concrete Jungle: Origins Section -->
+<section class="bg-surface-container-lowest py-24 px-6 md:px-12 mb-32">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row gap-16 items-center">
+<div class="w-full md:w-1/2 order-2 md:order-1">
+<div class="relative group">
+<img class="w-full aspect-square object-cover filter contrast-125" data-alt="Brutalist architectural detail of a concrete skyscraper with sharp angles and dramatic shadows against a dark sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY1n8rxbuYrd59F_gdnsSCUXJ_ZK42nAuNN4DOIbY-q_ZM-_thXrOY8FBXwnqta1IuUo9lfJsf6uIxw1NLlIye2324CI86VKpdzjG5Ec_yREJGUke-daeapzgEXJcnj94E1lEOAKcMyVUruebfzi-IzOOQkETbPz-VUrRPq0TTEPEAOKKs9Kld1D5XvlD65Id463MylkpQ6kmSmnKLL8srkdp6SJWj4JNW8GniNZ0THzPbVO0wxyTPBpGJrddXhfupSohlN7916Q0"/>
+<div class="absolute -bottom-6 -right-6 bg-primary-container p-8 hidden md:block">
+<span class="material-symbols-outlined text-4xl text-on-primary-container">domain</span>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2 order-1 md:order-2">
+<span class="font-headline text-primary-container font-bold tracking-[0.3em] uppercase block mb-4">Origins</span>
+<h3 class="font-headline font-black text-5xl md:text-7xl uppercase kerning-tight mb-8">CONCRETE<br/>JUNGLE</h3>
+<p class="font-body text-on-surface-variant text-xl leading-relaxed mb-8">
+                            We were forged in the alleyways where high-rises cast eternal shadows. DRIPPINWER emerged from a desire to translate the brutalist geometry of the city into textile form. Every stitch is a structural calculation; every fabric choice is a tactical decision.
+                        </p>
+<a class="inline-flex items-center gap-4 group" href="#">
+<span class="font-headline font-bold text-lg uppercase group-hover:text-primary-container transition-colors">View Archive</span>
+<span class="material-symbols-outlined text-primary-container group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Values Bento Grid -->
+<section class="px-6 md:px-12 mb-32">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<!-- Card 1 -->
+<div class="bg-surface-container-high p-8 flex flex-col justify-between aspect-square md:aspect-auto h-[400px]">
+<span class="material-symbols-outlined text-primary-container text-5xl" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<div>
+<h4 class="font-headline font-bold text-2xl uppercase mb-4">High Energy</h4>
+<p class="font-body text-on-surface-variant">Vibrating on the frequency of the future. Constant movement, no stagnation.</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-primary-container p-8 flex flex-col justify-between aspect-square md:aspect-auto h-[400px]">
+<span class="material-symbols-outlined text-on-primary-container text-5xl">precision_manufacturing</span>
+<div>
+<h4 class="font-headline font-bold text-2xl uppercase text-on-primary-container mb-4">Tactical Precision</h4>
+<p class="font-body text-on-primary-container/80">Every garment is engineered for durability and movement in urban terrain.</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-high p-8 flex flex-col justify-between aspect-square md:aspect-auto h-[400px]">
+<span class="material-symbols-outlined text-primary-container text-5xl">shield</span>
+<div>
+<h4 class="font-headline font-bold text-2xl uppercase mb-4">Elite Scarcity</h4>
+<p class="font-body text-on-surface-variant">Limited drops. Absolute exclusivity. We do not mass produce; we curate.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-6 md:px-12 text-center mb-32">
+<div class="max-w-4xl mx-auto py-24 border-y border-outline-variant/20">
+<h2 class="font-headline font-black text-5xl md:text-8xl uppercase mb-12">JOIN THE<br/>VANGUARD</h2>
+<button class="bg-primary-container text-on-primary-container font-headline font-bold text-xl uppercase px-12 py-6 hover:brightness-110 active:scale-95 transition-all">
+                    Explore the collection
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#131313] w-full 0px-radius w-full flex flex-col items-center py-12 px-6 gap-8 border-t border-[#484848]/10">
+<div class="text-[#cafd00] font-black text-3xl font-['Space_Grotesk'] uppercase tracking-tighter">DRIPPINWER</div>
+<nav class="flex flex-wrap justify-center gap-8">
+<a class="text-white/40 font-['Space_Grotesk'] text-xs tracking-widest hover:text-white transition-colors" href="#">PRIVACY</a>
+<a class="text-white/40 font-['Space_Grotesk'] text-xs tracking-widest hover:text-white transition-colors" href="#">TERMS</a>
+<a class="text-white/40 font-['Space_Grotesk'] text-xs tracking-widest hover:text-white transition-colors" href="#">INSTAGRAM</a>
+<a class="text-white/40 font-['Space_Grotesk'] text-xs tracking-widest hover:text-white transition-colors" href="#">ARCHIVE</a>
+</nav>
+<div class="text-white/40 font-['Space_Grotesk'] text-[10px] tracking-widest">
+            ©2024 DRIPPINWER. ALL RIGHTS RESERVED.
+        </div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 px-4 bg-[#0e0e0e]/90 backdrop-blur-md">
+<button class="flex items-center justify-center text-white/50">
+<span class="material-symbols-outlined">home</span>
+</button>
+<button class="flex items-center justify-center text-white/50">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="flex items-center justify-center text-[#cafd00] scale-110">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="flex items-center justify-center text-white/50">
+<span class="material-symbols-outlined">person</span>
+</button>
+</nav>
+</body></html>

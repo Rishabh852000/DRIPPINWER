@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#0e0e0e",
+                    "tertiary-fixed": "#00e3fd",
+                    "inverse-surface": "#f9f9f9",
+                    "on-error": "#450900",
+                    "surface-bright": "#2c2c2c",
+                    "surface-container": "#191919",
+                    "surface-variant": "#262626",
+                    "secondary": "#e5e2e1",
+                    "secondary-fixed-dim": "#d6d4d3",
+                    "inverse-on-surface": "#555555",
+                    "tertiary-container": "#00e3fd",
+                    "on-primary-fixed": "#3a4a00",
+                    "on-secondary": "#525151",
+                    "secondary-fixed": "#e5e2e1",
+                    "background": "#0e0e0e",
+                    "on-tertiary-fixed-variant": "#005762",
+                    "on-tertiary-fixed": "#003840",
+                    "surface-container-highest": "#262626",
+                    "surface-container-low": "#131313",
+                    "on-surface": "#ffffff",
+                    "on-primary-container": "#4a5e00",
+                    "surface-dim": "#0e0e0e",
+                    "on-background": "#ffffff",
+                    "surface-tint": "#f3ffca",
+                    "tertiary-fixed-dim": "#00d4ec",
+                    "outline": "#757575",
+                    "surface-container-lowest": "#000000",
+                    "on-surface-variant": "#ababab",
+                    "error": "#ff7351",
+                    "on-primary": "#516700",
+                    "on-secondary-fixed": "#403f3f",
+                    "inverse-primary": "#516700",
+                    "tertiary": "#81ecff",
+                    "on-tertiary-container": "#004d57",
+                    "error-dim": "#d53d18",
+                    "outline-variant": "#484848",
+                    "primary": "#f3ffca",
+                    "primary-fixed": "#cafd00",
+                    "primary-dim": "#beee00",
+                    "tertiary-dim": "#00d4ec",
+                    "error-container": "#b92902",
+                    "on-tertiary": "#005762",
+                    "surface-container-high": "#1f1f1f",
+                    "on-secondary-fixed-variant": "#5c5b5b",
+                    "on-error-container": "#ffd2c8",
+                    "primary-container": "#cafd00",
+                    "secondary-dim": "#d6d4d3",
+                    "primary-fixed-dim": "#beee00",
+                    "on-primary-fixed-variant": "#526900",
+                    "on-secondary-container": "#d2d0cf",
+                    "secondary-container": "#474746"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Manrope"],
+                    "label": ["Space Grotesk"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #0e0e0e;
+            color: #ffffff;
+            font-family: 'Manrope', sans-serif;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+    </style>
+<style>
+        body {
+          min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopAppBar -->
+<nav class="flex justify-between items-center px-6 py-4 fixed top-0 w-full z-50 bg-opacity-90 backdrop-blur-md bg-[#0e0e0e] dark:bg-[#0e0e0e]">
+<div class="flex items-center gap-4">
+<button class="text-white hover:bg-[#1f1f1f] transition-colors duration-200 p-2 active:scale-95 duration-100">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+<div class="text-2xl font-black tracking-tighter text-[#cafd00] font-['Space_Grotesk'] uppercase">
+        DRIPPINWER
+    </div>
+<div class="flex items-center gap-2">
+<button class="text-white hover:bg-[#1f1f1f] transition-colors duration-200 p-2 active:scale-95 duration-100">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</nav>
+<main class="pt-24 pb-32 px-6">
+<!-- Hero Section / Marquee -->
+<div class="mb-12 overflow-hidden bg-tertiary-container py-3">
+<div class="whitespace-nowrap flex gap-12 animate-[marquee_20s_linear_infinite] uppercase font-['Space_Grotesk'] font-bold text-on-tertiary-container text-sm tracking-widest">
+<span>LIVE LAUNCH: NEO-TOKYO SERIES</span>
+<span>•</span>
+<span>Free Worldwide Shipping on Orders Over $150</span>
+<span>•</span>
+<span>Limited Edition 1/100</span>
+<span>•</span>
+<span>LIVE LAUNCH: NEO-TOKYO SERIES</span>
+<span>•</span>
+<span>Free Worldwide Shipping on Orders Over $150</span>
+</div>
+</div>
+<div class="flex flex-col md:flex-row gap-12">
+<!-- Sidebar Filters (Web) -->
+<aside class="hidden md:block w-64 flex-shrink-0">
+<div class="sticky top-28 space-y-12">
+<section>
+<h3 class="font-['Space_Grotesk'] text-xs font-black uppercase tracking-widest text-primary-container mb-6">Collections</h3>
+<ul class="space-y-4 font-['Manrope'] text-sm">
+<li><button class="text-white hover:text-primary-container transition-colors">ALL DROPS</button></li>
+<li><button class="text-on-surface-variant hover:text-white transition-colors font-bold text-white">NEO-TOKYO</button></li>
+<li><button class="text-on-surface-variant hover:text-white transition-colors">VOID TECH</button></li>
+<li><button class="text-on-surface-variant hover:text-white transition-colors">CYBER CORE</button></li>
+<li><button class="text-on-surface-variant hover:text-white transition-colors">ESSENTIALS</button></li>
+</ul>
+</section>
+<section>
+<h3 class="font-['Space_Grotesk'] text-xs font-black uppercase tracking-widest text-primary-container mb-6">Size Picker</h3>
+<div class="grid grid-cols-3 gap-2">
+<button class="aspect-square bg-surface-container-high flex items-center justify-center font-['Space_Grotesk'] text-xs font-bold hover:bg-primary-container hover:text-on-primary-container transition-all">S</button>
+<button class="aspect-square bg-primary-container text-on-primary-container flex items-center justify-center font-['Space_Grotesk'] text-xs font-bold">M</button>
+<button class="aspect-square bg-surface-container-high flex items-center justify-center font-['Space_Grotesk'] text-xs font-bold hover:bg-primary-container hover:text-on-primary-container transition-all">L</button>
+<button class="aspect-square bg-surface-container-high flex items-center justify-center font-['Space_Grotesk'] text-xs font-bold hover:bg-primary-container hover:text-on-primary-container transition-all">XL</button>
+<button class="aspect-square bg-surface-container-high flex items-center justify-center font-['Space_Grotesk'] text-xs font-bold hover:bg-primary-container hover:text-on-primary-container transition-all">2XL</button>
+</div>
+</section>
+</div>
+</aside>
+<!-- Product Grid -->
+<div class="flex-grow">
+<div class="flex justify-between items-end mb-8 border-b border-outline-variant pb-4 border-opacity-20">
+<h1 class="font-['Space_Grotesk'] text-5xl md:text-7xl font-black uppercase leading-none tracking-tighter">
+                    T-SHIRTS<br/><span class="text-primary-container text-2xl md:text-3xl">LIVE_DROPS_01</span>
+</h1>
+<button class="flex items-center gap-2 font-['Space_Grotesk'] text-xs font-bold uppercase text-on-surface-variant hover:text-white transition-colors md:hidden">
+                    Filters <span class="material-symbols-outlined text-sm">tune</span>
+</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-y-12 gap-x-6">
+<!-- Product Card 1 -->
+<div class="group relative bg-surface-container-low overflow-hidden">
+<div class="aspect-[3/4] w-full overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale-0" data-alt="Model in Neo-Tokyo oversized black t-shirt with minimal text, industrial lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAn4FSj1nj3pLrFuIs0qc6hUxh7qNamsXyhLufdqNUQSfHzOBgzRi6MTDg2K7D51kk8ZDYcKrA-4Zhova0o6Fl6o5wGSd2sWAK71IZye6Wpqjgqum3wpLkiBdwqf49pyTGMaiDDbi46VDnJlAA9iBHynSGzU1rsXURhKvl20PsbQ_ok5rhIjmwpxpKgApaTB-3xrXWXT_2fc3P7sJXc5CK9y-7Tz8_5X9qkWBWA0GK0hEvZGdR4lcGORtatZPVylnqE0J_4QazwHN4"/>
+<div class="absolute inset-0 bg-surface-container-highest opacity-0 group-hover:opacity-10 transition-opacity"></div>
+<div class="absolute bottom-4 left-4 right-4 flex gap-2 translate-y-20 group-hover:translate-y-0 transition-transform duration-300">
+<button class="flex-grow bg-primary-container text-on-primary-container py-3 font-['Space_Grotesk'] font-bold text-xs uppercase tracking-widest active:scale-95 transition-transform">Add to Cart</button>
+<button class="bg-surface-bright text-white p-3 flex items-center justify-center active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-xl" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-['Manrope'] font-bold text-lg leading-tight uppercase">Cyber-Sigilism Heavy Tee</h3>
+<span class="font-['Space_Grotesk'] font-black text-xl text-primary-container">$85</span>
+</div>
+<p class="text-on-surface-variant text-xs font-['Manrope'] uppercase tracking-widest mb-4">Neo-Tokyo Drop</p>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-surface-container-high text-[10px] font-bold font-['Space_Grotesk']">OVERSIZED FIT</span>
+<span class="px-2 py-1 bg-surface-container-high text-[10px] font-bold font-['Space_Grotesk']">300 GSM</span>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group relative bg-surface-container-low overflow-hidden">
+<div class="aspect-[3/4] w-full overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale-0" data-alt="Acid wash distressed streetwear t-shirt detail, premium lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDnF-gH8obwm6hE5teUHQsWHn9wPMLq8Lyi9Abmih2Icpq6DdaK8eZgGL_BebLqANtWVmXuoco901bNeDzdMwQcM7WCJ_D6ViLmEpxxNQ8GXEPsO1QNPf2CI3JPb4Uoxf6lQuy1m30cp8L8JFbyf3f6Thh4zfcCbQqvnLDdHd931VPSVW9xP7KeS1Kp5GlgOsaYSA1NRZzsBzqHBtPM_Hm--404VdVHsMcpvNLqLjHZcOv2PwHYlzDEnBHdSuHo2B_PM_WkZ20ScA"/>
+<div class="absolute bottom-4 left-4 right-4 flex gap-2 translate-y-20 group-hover:translate-y-0 transition-transform duration-300">
+<button class="flex-grow bg-primary-container text-on-primary-container py-3 font-['Space_Grotesk'] font-bold text-xs uppercase tracking-widest active:scale-95 transition-transform">Add to Cart</button>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-['Manrope'] font-bold text-lg leading-tight uppercase">System Error Distressed</h3>
+<span class="font-['Space_Grotesk'] font-black text-xl text-primary-container">$72</span>
+</div>
+<p class="text-on-surface-variant text-xs font-['Manrope'] uppercase tracking-widest mb-4">Void Tech Series</p>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-surface-container-high text-[10px] font-bold font-['Space_Grotesk']">BOX CUT</span>
+<span class="px-2 py-1 bg-surface-container-high text-[10px] font-bold font-['Space_Grotesk']">VINTAGE WASH</span>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group relative bg-surface-container-low overflow-hidden">
+<div class="aspect-[3/4] w-full overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale-0" data-alt="High-end streetwear model in black t-shirt with iridescent graphics" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPHdiVtXoIRsyhmoFfJdbrsIP8I5QMc-KuXc8AZfWME1gEUtS8FSFnI9G6JUNBO5Fi0fl6-nwascLueL3Pb1qossXlS9sVtfAwNSqhk-s3fRUNwA0_cWqk7zml7Uk-YuaQS8sTdyweulDTQXdpHQAv9MIKSXrI85mAX1LCfrYJL8YzQSUmux4ZqGwohC6c3dJ49cIwCV2fFxgt0RpYN5WUnkG0YpEHa9zcS3Xq49rQ_wWvl4zh8269PHQ02w3Am-WBf9JgXyQ-r9E"/>
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 text-[10px] font-black uppercase font-['Space_Grotesk']">Restocking Soon</span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 flex gap-2 translate-y-20 group-hover:translate-y-0 transition-transform duration-300">
+<button class="flex-grow bg-white text-black py-3 font-['Space_Grotesk'] font-bold text-xs uppercase tracking-widest active:scale-95 transition-transform">Notify Me</button>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-['Manrope'] font-bold text-lg leading-tight uppercase">Liquid Metal Core</h3>
+<span class="font-['Space_Grotesk'] font-black text-xl text-primary-container">$95</span>
+</div>
+<p class="text-on-surface-variant text-xs font-['Manrope'] uppercase tracking-widest mb-4">Limited Edition</p>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-surface-container-high text-[10px] font-bold font-['Space_Grotesk']">PREMIUM JERSEY</span>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group relative bg-surface-container-low overflow-hidden">
+<div class="aspect-[3/4] w-full overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale-0" data-alt="Model from back showing minimalist structural graphic on white t-shirt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmRyLCPqr3XDado2bdeE64f2AfkR2SwFtfopOlIqLqJ2Q8wdOt89GzjnYs79yviWqSxAaPL0f5mBWIvn9W3cC7wldhdMZQI42WWZQ5v5f-aVMxkYNy3BQXGV3y6c7scMdrDArNp1g7rKQcCIzeM1aR7K6d3tMuKoW_6eGlR9DogvN46xZqUoVXn80M6-Hn2nacjsd4ttAGUPxm2y6LHDrAd2FwbxeYXeDfGe0VoTkWayR9WKNCw2WYxDju5PqPjxSGaA1u0ENMYBY"/>
+<div class="absolute bottom-4 left-4 right-4 flex gap-2 translate-y-20 group-hover:translate-y-0 transition-transform duration-300">
+<button class="flex-grow bg-primary-container text-on-primary-container py-3 font-['Space_Grotesk'] font-bold text-xs uppercase tracking-widest active:scale-95 transition-transform">Quick Buy</button>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-['Manrope'] font-bold text-lg leading-tight uppercase">Monolith Construct Tee</h3>
+<span class="font-['Space_Grotesk'] font-black text-xl text-primary-container">$68</span>
+</div>
+<p class="text-on-surface-variant text-xs font-['Manrope'] uppercase tracking-widest mb-4">Essentials Collection</p>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-surface-container-high text-[10px] font-bold font-['Space_Grotesk']">STAPLE FIT</span>
+</div>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group relative bg-surface-container-low overflow-hidden">
+<div class="aspect-[3/4] w-full overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale-0" data-alt="Tactical techwear olive t-shirt with utility pockets on dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwsRM6CsL-aj8QbV67w6vCKtivuU0oy797z2_w0feMpgf7BDi6lkbGGXlXesy0lT4ldRq3F8qfmjEPHXQ49S9fxFN3SozCGskmDl_PiSPwPJoRYs3RUOVCyifUcGoWHeGRv2zG6sxCUbDAkpsFe3X4F0kQAbSTselX3Tc4gARprgJkvmWuXwTzZNEQnBMtiOiEfiyYJbrcAQtFjMOI_GlO1NWd5bG-TJhWrpcAXM_7z7B4ps28WWbHpTRNZZdjQ9CKX5Aw1k306aY"/>
+<div class="absolute bottom-4 left-4 right-4 flex gap-2 translate-y-20 group-hover:translate-y-0 transition-transform duration-300">
+<button class="flex-grow bg-primary-container text-on-primary-container py-3 font-['Space_Grotesk'] font-bold text-xs uppercase tracking-widest active:scale-95 transition-transform">Add to Cart</button>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-['Manrope'] font-bold text-lg leading-tight uppercase">Tactical Mesh Hybrid</h3>
+<span class="font-['Space_Grotesk'] font-black text-xl text-primary-container">$110</span>
+</div>
+<p class="text-on-surface-variant text-xs font-['Manrope'] uppercase tracking-widest mb-4">Cyber Core Drop</p>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-surface-container-high text-[10px] font-bold font-['Space_Grotesk']">CARGO TECH</span>
+<span class="px-2 py-1 bg-surface-container-high text-[10px] font-bold font-['Space_Grotesk']">DURABLE</span>
+</div>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group relative bg-surface-container-low overflow-hidden">
+<div class="aspect-[3/4] w-full overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale-0" data-alt="Model in dark urban setting with purple neon lights wearing kanji graphic tee" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRB6-C38bI0vBWAkzYBY_h-ZrtgY5yP7Qoj4Pb0nZ8QCa8mxS5HQj8xizM45bJDY9RFym1hDiJ1mzltaIzQdOYhFqBIRGuirf2jgUMPebLSUEw6z-e7l5gW1os6YQetf-CblxXTOiPFQYPLEFEpx6b-tvrAX4jstHpTbtw8BUKOcPV86-KuCRppRwUboPTCfLDu5lrE1SrEa_CmAI3TN_e5OUSqjiqnnFj7piYPR3ufEZ5gavLQVAaHMhrP3fUw7mdV2w_4HyI5UE"/>
+<div class="absolute bottom-4 left-4 right-4 flex gap-2 translate-y-20 group-hover:translate-y-0 transition-transform duration-300">
+<button class="flex-grow bg-primary-container text-on-primary-container py-3 font-['Space_Grotesk'] font-bold text-xs uppercase tracking-widest active:scale-95 transition-transform">Add to Cart</button>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-['Manrope'] font-bold text-lg leading-tight uppercase">Glitch Kanji Graphic</h3>
+<span class="font-['Space_Grotesk'] font-black text-xl text-primary-container">$78</span>
+</div>
+<p class="text-on-surface-variant text-xs font-['Manrope'] uppercase tracking-widest mb-4">Neo-Tokyo Drop</p>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-surface-container-high text-[10px] font-bold font-['Space_Grotesk']">BACK PRINT</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center h-16 bg-[#0e0e0e] border-t border-outline-variant border-opacity-20">
+<a class="flex flex-col items-center justify-center text-[#484848] pt-2 hover:text-white transition-all scale-110 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#cafd00] pt-2 hover:text-white transition-all scale-110 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#484848] pt-2 hover:text-white transition-all scale-110 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#484848] pt-2 hover:text-white transition-all scale-110 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</a>
+</nav>
+</body></html>

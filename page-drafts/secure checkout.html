@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DRIPPINWER | SECURE CHECKOUT</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#e5e2e1",
+                        "inverse-surface": "#f9f9f9",
+                        "secondary-fixed": "#e5e2e1",
+                        "inverse-primary": "#516700",
+                        "on-error-container": "#ffd2c8",
+                        "outline-variant": "#484848",
+                        "primary": "#f3ffca",
+                        "error-container": "#b92902",
+                        "on-tertiary-container": "#004d57",
+                        "on-tertiary-fixed-variant": "#005762",
+                        "on-secondary": "#525151",
+                        "on-primary-container": "#4a5e00",
+                        "error-dim": "#d53d18",
+                        "secondary-fixed-dim": "#d6d4d3",
+                        "surface-container-lowest": "#000000",
+                        "outline": "#757575",
+                        "surface-bright": "#2c2c2c",
+                        "tertiary": "#81ecff",
+                        "surface-tint": "#f3ffca",
+                        "secondary-dim": "#d6d4d3",
+                        "surface-container-low": "#131313",
+                        "inverse-on-surface": "#555555",
+                        "tertiary-container": "#00e3fd",
+                        "primary-fixed-dim": "#beee00",
+                        "primary-dim": "#beee00",
+                        "surface": "#0e0e0e",
+                        "surface-dim": "#0e0e0e",
+                        "secondary-container": "#474746",
+                        "on-secondary-fixed": "#403f3f",
+                        "on-tertiary": "#005762",
+                        "on-primary": "#516700",
+                        "on-background": "#ffffff",
+                        "background": "#0e0e0e",
+                        "on-surface": "#ffffff",
+                        "tertiary-fixed": "#00e3fd",
+                        "surface-container-highest": "#262626",
+                        "on-primary-fixed": "#3a4a00",
+                        "tertiary-dim": "#00d4ec",
+                        "error": "#ff7351",
+                        "on-secondary-container": "#d2d0cf",
+                        "on-error": "#450900",
+                        "primary-container": "#cafd00",
+                        "on-surface-variant": "#ababab",
+                        "surface-container": "#191919",
+                        "on-secondary-fixed-variant": "#5c5b5b",
+                        "tertiary-fixed-dim": "#00d4ec",
+                        "on-tertiary-fixed": "#003840",
+                        "surface-variant": "#262626",
+                        "surface-container-high": "#1f1f1f",
+                        "on-primary-fixed-variant": "#526900",
+                        "primary-fixed": "#cafd00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Manrope"],
+                        "label": ["Space Grotesk"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        input:focus { outline: none !important; ring: 0 !important; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-[#0e0e0e] dark:bg-[#0e0e0e] rounded-none w-full top-0 sticky z-50 flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="text-[#cafd00] active:scale-95 transition-transform">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-['Space_Grotesk'] tracking-tighter uppercase text-2xl font-black tracking-tighter text-[#cafd00]">DRIPPINWER</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8 font-label text-sm uppercase tracking-widest">
+<a class="text-white hover:text-[#cafd00] transition-colors duration-200" href="#">Shop</a>
+<a class="text-white hover:text-[#cafd00] transition-colors duration-200" href="#">Collections</a>
+<a class="text-white hover:text-[#cafd00] transition-colors duration-200" href="#">Drops</a>
+</nav>
+<button class="text-[#cafd00] active:scale-95 transition-transform">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-12 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Order Summary Section (Editorial Style) -->
+<section class="lg:col-span-5 order-1 lg:order-2 space-y-8">
+<div class="bg-surface-container-low p-8 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-9xl">receipt_long</span>
+</div>
+<h2 class="font-headline text-3xl font-bold uppercase tracking-tighter mb-8 border-l-4 border-primary-container pl-4">Your Selection</h2>
+<div class="space-y-6">
+<!-- Product Item -->
+<div class="flex gap-4 items-start group">
+<div class="w-24 h-32 bg-surface-container-highest flex-shrink-0">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Premium urban streetwear oversized hoodie in matte black hanging against a concrete wall, high contrast studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtSFZDNESpc3AgEuMqpjvEEnlIB86PeVVp5FzzJe6wjCCZ9BH1GMZuGsXKHH6TWYwel7ErL2DJ0_CJlVaejadVs6t2HcrrQy9vkALMHTyJlIzxmDGfwHk7hUtvbzVVA7CggU5RRVSqzEJk3mp-spWKE5igvqxl2j4GOgstkhtLhN9Z8ajJnnWhaEdlzuWtbWH2BAx5lYajjlwiGy5iH575B9hTrUdSny79yZZvbgpFx9Fw_2ctJWnNw7wNoZKoEB2I2IyDGHsTV90"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<h3 class="font-headline text-lg font-semibold leading-tight">"VOID-X" OVERSIZED TECH HOODIE</h3>
+<span class="font-headline font-bold text-primary">$185.00</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-1 uppercase tracking-wider">Size: XL / Color: Phantom Black</p>
+<div class="mt-2 text-xs font-label text-tertiary tracking-widest uppercase">Limited Release</div>
+</div>
+</div>
+<!-- Product Item -->
+<div class="flex gap-4 items-start group">
+<div class="w-24 h-32 bg-surface-container-highest flex-shrink-0">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Sleek neon yellow designer sneakers on a dark reflective surface, cinematic lighting with heavy shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkNhHct-kBRU4nHjIpa-R7BcnYn4kIoqaiTt6vuNHhcw9drCffdjRg_mYqjDegfIY4JtY6CBIsAztlnNy4rm1gO5_FEItYjStvkrVCBFdpryHaWHwksPtOrMO4o_8OgDfmur0fsJ9ZkcGtto6zDmymUDMazDZFEPfikcVugRgcEi2zmmF9Hym7YCQTbBTWjDAvExVQg-11-M2X8-D4U80Jd2396OUDRpKomrkJ2kSSsWoEkzH4ASchy9P9XGoLYA8f1EkFOcZ2njo"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<h3 class="font-headline text-lg font-semibold leading-tight">NEON STRIKE V2 SNEAKERS</h3>
+<span class="font-headline font-bold text-primary">$420.00</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-1 uppercase tracking-wider">Size: 44 / Color: Acid Yellow</p>
+</div>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-outline-variant/20 space-y-4">
+<div class="flex justify-between font-body text-on-surface-variant uppercase tracking-widest text-sm">
+<span>Subtotal</span>
+<span>$605.00</span>
+</div>
+<div class="flex justify-between font-body text-on-surface-variant uppercase tracking-widest text-sm">
+<span>Global Express Shipping</span>
+<span class="text-tertiary">FREE</span>
+</div>
+<div class="flex justify-between font-headline text-2xl font-black uppercase tracking-tighter pt-4 text-primary">
+<span>Total</span>
+<span>$605.00</span>
+</div>
+</div>
+</div>
+<!-- Trust Badges -->
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container p-4 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">verified_user</span>
+<span class="text-[10px] font-label font-bold uppercase tracking-widest">Secure 256-bit Encryption</span>
+</div>
+<div class="bg-surface-container p-4 flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary text-xl">local_shipping</span>
+<span class="text-[10px] font-label font-bold uppercase tracking-widest">Priority Worldwide Drop</span>
+</div>
+</div>
+</section>
+<!-- Payment Flow Section -->
+<section class="lg:col-span-7 order-2 lg:order-1 space-y-12">
+<div>
+<h2 class="font-headline text-4xl font-black uppercase tracking-tighter mb-2">Checkout</h2>
+<p class="text-on-surface-variant uppercase tracking-[0.2em] text-xs">Secure Transaction Protocol // DRIP-PAY-09</p>
+</div>
+<!-- Payment Method Selection -->
+<div class="space-y-4">
+<label class="font-label text-xs font-bold uppercase tracking-widest text-on-surface-variant">Select Payment Method</label>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<button class="flex flex-col items-center justify-center p-6 border-2 border-primary-container bg-surface-container-high transition-all">
+<span class="material-symbols-outlined text-3xl text-primary mb-2">credit_card</span>
+<span class="font-label text-[10px] font-bold uppercase tracking-widest">Credit Card</span>
+</button>
+<button class="flex flex-col items-center justify-center p-6 border-2 border-transparent bg-surface-container-low hover:bg-surface-container-high transition-all">
+<span class="material-symbols-outlined text-3xl mb-2">payment_card</span>
+<span class="font-label text-[10px] font-bold uppercase tracking-widest">Apple Pay</span>
+</button>
+<button class="flex flex-col items-center justify-center p-6 border-2 border-transparent bg-surface-container-low hover:bg-surface-container-high transition-all">
+<span class="material-symbols-outlined text-3xl mb-2">payments</span>
+<span class="font-label text-[10px] font-bold uppercase tracking-widest">PayPal</span>
+</button>
+</div>
+</div>
+<!-- Credit Card Details -->
+<div class="space-y-8 bg-surface-container-low p-8">
+<div class="flex justify-between items-center mb-4">
+<h3 class="font-headline text-xl font-bold uppercase tracking-tight">Card Details</h3>
+<div class="flex gap-2">
+<div class="w-8 h-5 bg-white/10 rounded-sm"></div>
+<div class="w-8 h-5 bg-white/10 rounded-sm"></div>
+<div class="w-8 h-5 bg-white/10 rounded-sm"></div>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-8">
+<!-- Card Number -->
+<div class="group relative">
+<label class="block font-label text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-1 group-focus-within:text-primary transition-colors">Card Number</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-4 font-headline text-xl tracking-widest placeholder:text-outline focus:border-primary-container transition-all" placeholder="0000 0000 0000 0000" type="text"/>
+<div class="absolute right-0 bottom-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<!-- Expiry -->
+<div class="group">
+<label class="block font-label text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-1 group-focus-within:text-primary">Expiry Date</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-4 font-headline text-xl tracking-widest placeholder:text-outline focus:border-primary-container transition-all" placeholder="MM/YY" type="text"/>
+</div>
+<!-- CVV -->
+<div class="group">
+<label class="block font-label text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-1 group-focus-within:text-primary">CVV / CVC</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-4 font-headline text-xl tracking-widest placeholder:text-outline focus:border-primary-container transition-all" placeholder="***" type="password"/>
+</div>
+</div>
+<!-- Cardholder -->
+<div class="group">
+<label class="block font-label text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-1 group-focus-within:text-primary">Cardholder Name</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-4 font-headline text-xl tracking-tighter uppercase placeholder:text-outline focus:border-primary-container transition-all" placeholder="ALEX MERCER" type="text"/>
+</div>
+</div>
+</div>
+<!-- Billing Address -->
+<div class="space-y-8">
+<div class="flex justify-between items-end">
+<h3 class="font-headline text-2xl font-bold uppercase tracking-tight">Billing Address</h3>
+<button class="text-[10px] font-label font-bold uppercase tracking-widest text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">check_box</span> Same as shipping
+                    </button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="group md:col-span-2">
+<label class="block font-label text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-1 group-focus-within:text-primary">Street Address</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-3 font-body tracking-wide placeholder:text-outline focus:border-primary-container transition-all" placeholder="124 ARCHITECT ST." type="text"/>
+</div>
+<div class="group">
+<label class="block font-label text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-1 group-focus-within:text-primary">City</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-3 font-body tracking-wide placeholder:text-outline focus:border-primary-container transition-all" placeholder="NEW YORK" type="text"/>
+</div>
+<div class="group">
+<label class="block font-label text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-1 group-focus-within:text-primary">Postal Code</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-3 font-body tracking-wide placeholder:text-outline focus:border-primary-container transition-all" placeholder="10001" type="text"/>
+</div>
+</div>
+</div>
+<!-- Action Button -->
+<div class="pt-8">
+<button class="group w-full bg-primary-container hover:bg-primary py-8 flex items-center justify-center gap-4 transition-all duration-300 relative overflow-hidden">
+<span class="font-headline text-2xl font-black text-on-primary-container uppercase tracking-tighter relative z-10">Complete Order</span>
+<span class="material-symbols-outlined text-on-primary-container font-black relative z-10 transition-transform group-hover:translate-x-2">arrow_forward</span>
+<!-- Chemical Glow Effect -->
+<div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
+</button>
+<p class="text-center mt-6 text-[10px] font-label text-on-surface-variant uppercase tracking-widest">By clicking "Complete Order", you agree to our Terms of Service &amp; Privacy Policy.</p>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center py-4 px-2 bg-[#0e0e0e]/80 backdrop-blur-xl">
+<button class="flex flex-col items-center justify-center text-white/50 active:scale-90 transition-all">
+<span class="material-symbols-outlined">home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-white/50 active:scale-90 transition-all">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#cafd00] scale-110 active:scale-90 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
+</button>
+<button class="flex flex-col items-center justify-center text-white/50 active:scale-90 transition-all">
+<span class="material-symbols-outlined">person</span>
+</button>
+</nav>
+<footer class="bg-surface-container-lowest py-16 px-6 mt-20 border-t border-outline-variant/10">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="md:col-span-2">
+<h4 class="font-headline text-4xl font-black text-primary mb-4">DRIPPINWER</h4>
+<p class="text-on-surface-variant font-body max-w-sm">Redefining the urban blueprint. High-end hardware for the digital vanguard.</p>
+</div>
+<div>
+<h5 class="font-label text-xs font-bold uppercase tracking-widest text-on-surface mb-6">Support</h5>
+<ul class="space-y-4 font-body text-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">Shipping Info</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Returns</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label text-xs font-bold uppercase tracking-widest text-on-surface mb-6">Social</h5>
+<ul class="space-y-4 font-body text-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">Instagram</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">X / Twitter</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Discord</a></li>
+</ul>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DRIPPINWER | LOGIN</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary": "#e5e2e1",
+                      "inverse-surface": "#f9f9f9",
+                      "secondary-fixed": "#e5e2e1",
+                      "inverse-primary": "#516700",
+                      "on-error-container": "#ffd2c8",
+                      "outline-variant": "#484848",
+                      "primary": "#f3ffca",
+                      "error-container": "#b92902",
+                      "on-tertiary-container": "#004d57",
+                      "on-tertiary-fixed-variant": "#005762",
+                      "on-secondary": "#525151",
+                      "on-primary-container": "#4a5e00",
+                      "error-dim": "#d53d18",
+                      "secondary-fixed-dim": "#d6d4d3",
+                      "surface-container-lowest": "#000000",
+                      "outline": "#757575",
+                      "surface-bright": "#2c2c2c",
+                      "tertiary": "#81ecff",
+                      "surface-tint": "#f3ffca",
+                      "secondary-dim": "#d6d4d3",
+                      "surface-container-low": "#131313",
+                      "inverse-on-surface": "#555555",
+                      "tertiary-container": "#00e3fd",
+                      "primary-fixed-dim": "#beee00",
+                      "primary-dim": "#beee00",
+                      "surface": "#0e0e0e",
+                      "surface-dim": "#0e0e0e",
+                      "secondary-container": "#474746",
+                      "on-secondary-fixed": "#403f3f",
+                      "on-tertiary": "#005762",
+                      "on-primary": "#516700",
+                      "on-background": "#ffffff",
+                      "background": "#0e0e0e",
+                      "on-surface": "#ffffff",
+                      "tertiary-fixed": "#00e3fd",
+                      "surface-container-highest": "#262626",
+                      "on-primary-fixed": "#3a4a00",
+                      "tertiary-dim": "#00d4ec",
+                      "error": "#ff7351",
+                      "on-secondary-container": "#d2d0cf",
+                      "on-error": "#450900",
+                      "primary-container": "#cafd00",
+                      "on-surface-variant": "#ababab",
+                      "surface-container": "#191919",
+                      "on-secondary-fixed-variant": "#5c5b5b",
+                      "tertiary-fixed-dim": "#00d4ec",
+                      "on-tertiary-fixed": "#003840",
+                      "surface-variant": "#262626",
+                      "surface-container-high": "#1f1f1f",
+                      "on-primary-fixed-variant": "#526900",
+                      "primary-fixed": "#cafd00"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0px",
+                      "lg": "0px",
+                      "xl": "0px",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Space Grotesk"],
+                      "body": ["Manrope"],
+                      "label": ["Space Grotesk"]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #0e0e0e;
+            color: #ffffff;
+            font-family: 'Manrope', sans-serif;
+        }
+        .kinetic-bg {
+            background: linear-gradient(135deg, #0e0e0e 0%, #131313 100%);
+        }
+        .neon-glow:hover {
+            box-shadow: 0 0 20px rgba(202, 253, 0, 0.4);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-[#0e0e0e] dark:bg-[#0e0e0e] text-[#cafd00] font-['Space_Grotesk'] tracking-tighter uppercase rounded-none w-full top-0 sticky z-50 flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#cafd00] active:scale-95 transition-transform cursor-pointer">menu</span>
+<h1 class="text-2xl font-black tracking-tighter text-[#cafd00]">DRIPPINWER</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#cafd00] active:scale-95 transition-transform cursor-pointer">shopping_bag</span>
+</div>
+</header>
+<main class="min-h-[calc(100vh-64px)] flex flex-col md:flex-row">
+<!-- Visual Anchor (Desktop) -->
+<div class="hidden md:flex md:w-1/2 relative bg-surface-container overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover grayscale brightness-50 contrast-125" data-alt="Gritty urban portrait of a model in oversized black streetwear posing against a brutalist concrete wall with dramatic high-contrast lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-ejfMMptUQoYgF6dU0X5wNtdwzYAqm9rDH12oyhEKcRs1IPvUQHfWt-pbQeBK6EufGb6SRvCuxYAOJY1C1LA4aru7ZWZKfjqTkJ5_ItwH9H5GiiwcmrPG_SRHGxUEMS5acmoYW4eH9m4-aH6Y8rembr3LQO-dVzaaLdwvrqwwHNJt1j51-Xe1poiAai2_5m4eCF9E5ytHHk65GYWq6Ry2RLxtsTpZud147_FD26iaH_G_RcYARvHi7pk1c3eWSljYTBF_MvMU7bw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-12 left-12 max-w-md">
+<p class="font-headline text-5xl font-black tracking-tighter leading-none text-white uppercase italic">
+                    NO COMPROMISE.<br/>
+<span class="text-primary-container">NO LIMITS.</span>
+</p>
+</div>
+</div>
+<!-- Login Form Section -->
+<div class="w-full md:w-1/2 flex items-center justify-center p-8 md:p-16 kinetic-bg">
+<div class="w-full max-w-md space-y-12">
+<!-- Headline -->
+<div class="space-y-2">
+<h2 class="font-headline text-6xl font-black tracking-tighter uppercase leading-none">
+                        WELCOME<br/>BACK
+                    </h2>
+<div class="h-1 w-24 bg-primary-container"></div>
+</div>
+<!-- Input Fields -->
+<form class="space-y-8">
+<div class="space-y-6">
+<div class="group">
+<label class="font-label text-[10px] font-bold tracking-widest uppercase text-on-surface-variant block mb-2 group-focus-within:text-primary-container transition-colors" for="email">IDENTIFICATION / EMAIL</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-3 font-body text-lg placeholder:text-outline-variant/50 transition-all" id="email" placeholder="USER@DRIPPINWER.COM" type="email"/>
+</div>
+<div class="group">
+<label class="font-label text-[10px] font-bold tracking-widest uppercase text-on-surface-variant block mb-2 group-focus-within:text-primary-container transition-colors" for="password">ACCESS KEY / PASSWORD</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-3 font-body text-lg placeholder:text-outline-variant/50 transition-all" id="password" placeholder="••••••••••••" type="password"/>
+</div>
+</div>
+<div class="flex items-center justify-between font-label text-[10px] font-bold tracking-widest uppercase">
+<label class="flex items-center gap-2 cursor-pointer group">
+<input class="w-4 h-4 bg-transparent border-outline-variant rounded-none text-primary-container focus:ring-0 focus:ring-offset-0" type="checkbox"/>
+<span class="text-on-surface-variant group-hover:text-white transition-colors">Remember Session</span>
+</label>
+<a class="text-outline hover:text-primary-container transition-colors" href="#">Recover Access</a>
+</div>
+<!-- CTA Button -->
+<button class="w-full bg-primary-container text-on-primary-container font-headline font-black text-xl py-6 tracking-tighter uppercase active:scale-[0.98] transition-all neon-glow" type="submit">
+                        LOGIN
+                    </button>
+</form>
+<!-- Social Logins -->
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<div class="flex-grow h-px bg-outline-variant/30"></div>
+<span class="font-label text-[10px] font-bold tracking-widest uppercase text-outline">EXTERNAL AUTH</span>
+<div class="flex-grow h-px bg-outline-variant/30"></div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-3 py-4 border border-outline-variant hover:bg-surface-container-high transition-colors active:scale-95">
+<svg class="w-5 h-5 fill-white" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"></path>
+</svg>
+<span class="font-label text-xs font-bold tracking-widest uppercase">Google</span>
+</button>
+<button class="flex items-center justify-center gap-3 py-4 border border-outline-variant hover:bg-surface-container-high transition-colors active:scale-95">
+<svg class="w-5 h-5 fill-white" viewbox="0 0 24 24">
+<path d="M17.05 20.28c-.98.95-2.05 1.88-3.19 1.88-1.11 0-1.47-.68-2.75-.68-1.29 0-1.7.66-2.73.68-1.1.02-2.31-1.02-3.32-2.04-2.05-2.08-3.63-5.88-3.63-8.8 0-4.66 2.88-7.11 5.62-7.11 1.45 0 2.82.93 3.71.93s2.39-.93 4.1-.93c1.43 0 3.47.78 4.77 2.4-4.22 2.06-3.53 7.9 1.1 9.94-1.02 2.45-2.73 4.68-4.68 6.73zM15.47 3.31c-.82 1-2.22 1.68-3.41 1.68-.15-1.16.51-2.58 1.41-3.62 1.01-1.17 2.46-1.9 3.43-1.9.18 1.25-.61 2.84-1.43 3.84z"></path>
+</svg>
+<span class="font-label text-xs font-bold tracking-widest uppercase">Apple</span>
+</button>
+</div>
+</div>
+<!-- Footer Link -->
+<div class="pt-8 text-center">
+<p class="font-body text-sm text-outline">
+                        New to the Collective?
+                        <a class="block mt-2 font-headline font-bold text-lg text-primary hover:tracking-widest transition-all uppercase" href="#">Join the Inner Circle</a>
+</p>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center py-4 px-2 bg-[#0e0e0e]/80 dark:bg-[#0e0e0e]/80 backdrop-blur-xl">
+<div class="flex flex-col items-center justify-center text-white/50 hover:text-[#cafd00] active:scale-90 transition-all">
+<span class="material-symbols-outlined">home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-white/50 hover:text-[#cafd00] active:scale-90 transition-all">
+<span class="material-symbols-outlined">search</span>
+</div>
+<div class="flex flex-col items-center justify-center text-white/50 hover:text-[#cafd00] active:scale-90 transition-all">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#cafd00] scale-110 active:scale-90 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+</div>
+</nav>
+<!-- Aesthetic Decorative Elements -->
+<div class="fixed top-24 right-12 pointer-events-none hidden lg:block opacity-10">
+<p class="font-headline text-[160px] font-black leading-none uppercase select-none vertical-text">DW-24</p>
+</div>
+<style>
+        .vertical-text {
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+        }
+    </style>
+</body></html>

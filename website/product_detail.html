@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#0e0e0e",
+                    "tertiary-fixed": "#00e3fd",
+                    "inverse-surface": "#f9f9f9",
+                    "on-error": "#450900",
+                    "surface-bright": "#2c2c2c",
+                    "surface-container": "#191919",
+                    "surface-variant": "#262626",
+                    "secondary": "#e5e2e1",
+                    "secondary-fixed-dim": "#d6d4d3",
+                    "inverse-on-surface": "#555555",
+                    "tertiary-container": "#00e3fd",
+                    "on-primary-fixed": "#3a4a00",
+                    "on-secondary": "#525151",
+                    "secondary-fixed": "#e5e2e1",
+                    "background": "#0e0e0e",
+                    "on-tertiary-fixed-variant": "#005762",
+                    "on-tertiary-fixed": "#003840",
+                    "surface-container-highest": "#262626",
+                    "surface-container-low": "#131313",
+                    "on-surface": "#ffffff",
+                    "on-primary-container": "#4a5e00",
+                    "surface-dim": "#0e0e0e",
+                    "on-background": "#ffffff",
+                    "surface-tint": "#f3ffca",
+                    "tertiary-fixed-dim": "#00d4ec",
+                    "outline": "#757575",
+                    "surface-container-lowest": "#000000",
+                    "on-surface-variant": "#ababab",
+                    "error": "#ff7351",
+                    "on-primary": "#516700",
+                    "on-secondary-fixed": "#403f3f",
+                    "inverse-primary": "#516700",
+                    "tertiary": "#81ecff",
+                    "on-tertiary-container": "#004d57",
+                    "error-dim": "#d53d18",
+                    "outline-variant": "#484848",
+                    "primary": "#f3ffca",
+                    "primary-fixed": "#cafd00",
+                    "primary-dim": "#beee00",
+                    "tertiary-dim": "#00d4ec",
+                    "error-container": "#b92902",
+                    "on-tertiary": "#005762",
+                    "surface-container-high": "#1f1f1f",
+                    "on-secondary-fixed-variant": "#5c5b5b",
+                    "on-error-container": "#ffd2c8",
+                    "primary-container": "#cafd00",
+                    "secondary-dim": "#d6d4d3",
+                    "primary-fixed-dim": "#beee00",
+                    "on-primary-fixed-variant": "#526900",
+                    "on-secondary-container": "#d2d0cf",
+                    "secondary-container": "#474746"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Manrope"],
+                    "label": ["Space Grotesk"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #0e0e0e;
+            color: #ffffff;
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center px-6 py-4 fixed top-0 w-full z-50 bg-[#0e0e0e] bg-opacity-90 backdrop-blur-md">
+<div class="flex items-center gap-4">
+<button class="text-white hover:bg-[#1f1f1f] transition-colors duration-200 p-2 active:scale-95 duration-100">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<div class="text-2xl font-black tracking-tighter text-[#cafd00] font-['Space_Grotesk'] uppercase">
+            DRIPPINWER
+        </div>
+<div class="flex items-center gap-4">
+<button class="text-white hover:bg-[#1f1f1f] transition-colors duration-200 p-2 active:scale-95 duration-100">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-4 md:px-12 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-16">
+<!-- Left: High-Quality Product Images -->
+<div class="md:col-span-7 flex flex-col gap-4">
+<div class="bg-surface-container-low aspect-[3/4] w-full overflow-hidden relative">
+<div class="absolute top-4 left-4 z-10 bg-[#cafd00] text-[#000000] px-3 py-1 text-xs font-black uppercase tracking-widest font-label">Coming Soon</div>
+<img alt="Premium streetwear t-shirt" class="w-full h-full object-cover" data-alt="Close-up of a high-end black heavyweight cotton t-shirt with minimalist neon acid green graphic print in an urban industrial studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXE63lJytVq3GFASuS3udPs5xLHosQQI5dJNA0F2ZEWffr0kUj1Lec3Emy1PwBzFcGYvmyshdkwE2aWcxo8IH7-XIr-wrhLMIslDr0aYugkAl9U_EpmkITcg6JWG2Yi6FDc1pRVHAeZXowiEHoqv28v2tF16RvwnZ2p-hUCdfN0tXhtGn9B2DhkvQEk0sQOx1zlX4_SIZ33r4gS1iKwCQaAaAEpN3fSx7n5D3mhZeeeOwEUkFU6-4aeAot10cmC3_8_d0_jDT1RV0"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low aspect-[3/4] overflow-hidden">
+<img alt="Product detail" class="w-full h-full object-cover" data-alt="Detailed shot of reinforced double-stitched neckline and premium fabric texture of a black designer streetwear garment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5lYDZdNdKguaKdPqPA7slef6gcEIdBTXrynVp4uC2uIXx3NnxiQpAatBdss6yBPwcpf9vUN17rHrx4IPTbqB35bWwu2KVXZRt5BuHVdM3il5xXQa4vAZ3Xlayx_7A3i_C8BIqY5LugzZpWwIuDf5SAUg7AOEF9cUDmX49e6UHzlh4OKIUZKzcW7xPslTZeGZIEh-3u5ybehfmKwa5BrHfUjOwqyEdrRuJvjtgwxUzhvZVwfyy5U9mcEpDNRJZKr_l-n55hLo-Uto"/>
+</div>
+<div class="bg-surface-container-low aspect-[3/4] overflow-hidden">
+<img alt="Model wearing product" class="w-full h-full object-cover" data-alt="Young man with edgy style wearing an oversized black streetwear t-shirt leaning against a gritty concrete wall with dramatic shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByJnZEvRoSNq5F4-04ZMPhVDPwu9tqxWeKn044w-puG8DdhqQiZE6afQNCbIhjSQmNNbP6VFo3qwCKF505iSoUSttvAuO_OGnqTVqQ_gQS9Nehi4RkQ2EEVx1WRPFmx4gMDmXrWHaRXKeIGFpLaGfeigLrhRG07jglZFjhIP0ikmbciALz2clseIBbNu-fHigmH95ttnBw47yiQteZj_-9lZtIAT1Bbl868Ad6LpWy8i3jP48SUteSuNAs5ZkHUp538DCAHt7nWzw"/>
+</div>
+</div>
+</div>
+<!-- Right: Product Details -->
+<div class="md:col-span-5 flex flex-col">
+<div class="sticky top-28">
+<div class="mb-2 flex items-center justify-between">
+<span class="text-tertiary font-label text-sm tracking-widest uppercase">Upcoming Drop 042 Preview</span>
+<span class="material-symbols-outlined text-outline">share</span>
+</div>
+<h1 class="font-headline text-5xl md:text-6xl font-black uppercase tracking-tighter leading-none mb-4">
+                        Acid Core <br/>
+<span class="text-primary-container">Heavyweight</span>
+</h1>
+<div class="flex items-baseline gap-4 mb-8">
+<span class="font-headline text-3xl font-bold">PRICE TBA</span>
+</div>
+<div class="mb-10 space-y-4">
+<p class="font-body text-on-surface-variant leading-relaxed text-lg">
+                            Engineered for the urban vanguard. Crafted from 320GSM ultra-dense organic cotton. Features our signature "Acid Core" screen-print using UV-reactive pigments that glow under street lamps.
+                        </p>
+<div class="flex gap-6 py-4 border-y border-outline-variant/20">
+<div class="flex flex-col">
+<span class="text-[10px] text-outline uppercase font-label">Material</span>
+<span class="text-sm font-bold uppercase">100% Organic Cotton</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] text-outline uppercase font-label">Fit</span>
+<span class="text-sm font-bold uppercase">Boxy / Oversized</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] text-outline uppercase font-label">Weight</span>
+<span class="text-sm font-bold uppercase">320 GSM</span>
+</div>
+</div>
+</div>
+<!-- Size Picker -->
+<div class="mb-8 opacity-60">
+<div class="flex justify-between items-end mb-4">
+<span class="text-sm font-bold uppercase font-label tracking-wider">Available Sizes (Preview)</span>
+<button class="text-xs text-outline underline uppercase font-label">Size Guide</button>
+</div>
+<div class="grid grid-cols-5 gap-2">
+<button class="h-12 flex items-center justify-center bg-surface-container-highest text-on-surface-variant border-0 cursor-not-allowed" disabled="">XS</button>
+<button class="h-12 flex items-center justify-center bg-surface-container-highest text-on-surface-variant border-0 cursor-not-allowed" disabled="">S</button>
+<button class="h-12 flex items-center justify-center bg-surface-container-highest text-on-surface-variant border-0 cursor-not-allowed" disabled="">M</button>
+<button class="h-12 flex items-center justify-center bg-surface-container-highest text-on-surface-variant border-0 cursor-not-allowed" disabled="">L</button>
+<button class="h-12 flex items-center justify-center bg-surface-container-highest text-on-surface-variant border-0 cursor-not-allowed" disabled="">XL</button>
+</div>
+</div>
+<!-- CTA Section -->
+<div class="flex flex-col gap-4">
+<button class="w-full bg-surface-container-highest text-outline py-5 font-black uppercase tracking-widest text-lg cursor-not-allowed border border-outline-variant/20" disabled="">
+                            Coming Soon
+                        </button>
+<button class="w-full border border-outline-variant/30 py-4 text-on-surface font-bold uppercase tracking-widest text-sm hover:bg-surface-container transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">notifications</span>
+                            Notify Me on Drop
+                        </button>
+</div>
+<!-- Shipping Info -->
+<div class="mt-8 grid grid-cols-2 gap-4">
+<div class="flex items-start gap-3 bg-surface-container-low p-4">
+<span class="material-symbols-outlined text-primary-container">local_shipping</span>
+<div>
+<div class="text-[10px] font-bold uppercase text-outline">Shipping</div>
+<div class="text-xs uppercase">Worldwide Delivery</div>
+</div>
+</div>
+<div class="flex items-start gap-3 bg-surface-container-low p-4">
+<span class="material-symbols-outlined text-primary-container">event</span>
+<div>
+<div class="text-[10px] font-bold uppercase text-outline">Drop Date</div>
+<div class="text-xs uppercase">Coming Soon</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Editorial Section: Details & Care -->
+<section class="mt-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="order-2 md:order-1">
+<h2 class="font-headline text-4xl font-black uppercase mb-8 leading-none">The Technical <br/><span class="text-tertiary">Blueprint</span></h2>
+<div class="space-y-6 font-body text-on-surface-variant">
+<div class="bg-surface-container-low p-6">
+<h4 class="text-on-surface font-bold uppercase mb-2">Sustainable Foundation</h4>
+<p class="text-sm">GOTS-certified organic cotton, harvested with 90% less water than conventional fibers. Dyed using closed-loop technology.</p>
+</div>
+<div class="bg-surface-container-low p-6">
+<h4 class="text-on-surface font-bold uppercase mb-2">Urban Resilience</h4>
+<p class="text-sm">Reinforced shoulder tapes and reactive pigment dyes ensure the garment maintains its structural integrity and color depth through 100+ wash cycles.</p>
+</div>
+</div>
+</div>
+<div class="order-1 md:order-2 bg-surface-container overflow-hidden">
+<img alt="Tech details" class="w-full h-full object-cover" data-alt="Artistic macro shot of high-quality textile fibers and neon thread details in a futuristic techwear aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2q-zYRbYKp1Tqs61-zKXj-bYr4FpmPL2q0xOB2eaQxB6IqN3mUHaTnn-Ge7O0lHzhsZSX3WZxwW269MJjklL_9UJyOpZ-I03mkgEFCf8F0mxabd9rjEZxZwK8Y8ENJUlDqF0qN3OovHH6HLEcEW6lSdsvz458JIcivGd-ACQbHZ5RpqtkKpYsIKJmRYNOoxGxygRUA65I2t4Vj62JNNB6ZnjRMcQAWEzQ8uVWsWKFBO9QxS62coBYE-7EfYRGYlFUsXrg6bSpz2Q"/>
+</div>
+</section>
+<!-- Recommended Bento Grid -->
+<section class="mt-32">
+<h3 class="font-headline text-2xl font-black uppercase mb-8">Complete the Look (Coming Soon)</h3>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<!-- Bento Item 1 -->
+<div class="bg-surface-container-low p-4 group">
+<div class="aspect-square bg-surface-container-high mb-4 overflow-hidden">
+<img alt="Matching Pants" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Baggy black utility cargo pants with multiple pockets and neon yellow drawstrings on a minimalist background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBFeER5kf74YADBbFdZPsmsW9LfevslUk-E05x5frWn-3yXgiix3oiHGtVM9tycRdJCoqygs-BDwIFWBWNR3qtHYw9e4NT10xXuZJ91e-t54en9jLAeHM6Q6EmW0ZVNklJsHhWPImGUGAuAc9Y9PqmcmOr1_ge0aq9lY6u3545PtexZvx8nkwxpkoBWP_D9R90GsfpPnDTnNXqAYswu7KoAu_Y7oztoRvRa7E1tRygJakcfqUnSvsCMQor_iR4puvyzo-97xEYwHs"/>
+</div>
+<div class="text-[10px] text-outline uppercase font-label">Bottoms</div>
+<div class="flex justify-between items-center">
+<div class="text-xs font-bold uppercase">Utility Cargo</div>
+<div class="text-primary-container font-headline font-bold text-[10px]">TBA</div>
+</div>
+</div>
+<!-- Bento Item 2 -->
+<div class="bg-surface-container-low p-4 group">
+<div class="aspect-square bg-surface-container-high mb-4 overflow-hidden">
+<img alt="Shoes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Futuristic neon green and black sneakers with thick soles and technical mesh details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfAekBAWE8h0_moerYi8dCKCZryb5xBHG0_sGLfhMtDabX2f6CNnes4QU-8Jw1ol2-tkLyttgzSlSLYaOe1ifhOILU5asysp8BHYUfSbm33oBHT_kqjx-500Rc0HnI0221VBqcGPawyaLW-aFrmnV1W1oqsPZBLvA8XKgrQ9q0UBxd74SbvFJWQwzUUCts3TVY_74ucrU1sxp8sCIQt9IQtZdILRACviHKST0zeZk-LeH_P4PyurPA0l4LH2VlzN1SQyBBHIPekVw"/>
+</div>
+<div class="text-[10px] text-outline uppercase font-label">Footwear</div>
+<div class="flex justify-between items-center">
+<div class="text-xs font-bold uppercase">Flux Run 01</div>
+<div class="text-primary-container font-headline font-bold text-[10px]">TBA</div>
+</div>
+</div>
+<!-- Bento Item 3 -->
+<div class="bg-surface-container-low p-4 group">
+<div class="aspect-square bg-surface-container-high mb-4 overflow-hidden">
+<img alt="Hat" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Black technical bucket hat with neon acid green embroidery logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFSpX-Xrw1djoN3UUBFbGPVFZ2CUWyZXV1ZDB616Pr0CGKsGoAERt7F0xAojVpr_a6y3do1ujiyKvxmiNOAdmSQoZGHruY-FBpeU5BrBkZwAp9_fwcBFi4MATTauli98UCU0xiTRX59H5_piKJwryol_ja9pOwBuaxf3OihCErrob3I9WfYapsY8VmG2CP6-N2RW4t7x9IfUB_l3RVDopBINOjM1iHIV-eq7_gZp-9TJhCxYyZYcPzmsLjJd7DopVFwIme_9Y8_50"/>
+</div>
+<div class="text-[10px] text-outline uppercase font-label">Accessories</div>
+<div class="flex justify-between items-center">
+<div class="text-xs font-bold uppercase">Core Beanie</div>
+<div class="text-primary-container font-headline font-bold text-[10px]">TBA</div>
+</div>
+</div>
+<!-- Bento Item 4 -->
+<div class="bg-surface-container-low p-4 group">
+<div class="aspect-square bg-surface-container-high mb-4 overflow-hidden">
+<img alt="Outerwear" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Matte black puffer jacket with architectural silhouette and glossy neon details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEAGAz3OVqN3b4ctcTiCsBvG1VLScLhhaG0Jfcaw2M7KTKZtS7YjYdjO8i8lDXbkDLbrBMSpB3swXWWPyrgVV5a3n3Fr74r3W2syJPqUZ-t2HUnuyvSyKJFztVKcSCnrIYWWju1RzP2ZBLX3JfnEJWF-lxQdguSzwwKS3E4KljR7PYZPo6V5-d28UuQRzNyJZeRbYVSDvD8cRtlCVr8SKbyViHKW4nbZrsHiMkc8eC7c4z6qbqbou8ajMiGu7s78E_xD4-ln2pkMk"/>
+</div>
+<div class="text-[10px] text-outline uppercase font-label">Outerwear</div>
+<div class="flex justify-between items-center">
+<div class="text-xs font-bold uppercase">Ghost Puffer</div>
+<div class="text-primary-container font-headline font-bold text-[10px]">TBA</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center h-16 bg-[#0e0e0e] border-t border-outline-variant/10">
+<a class="flex flex-col items-center justify-center text-[#484848] pt-2 hover:text-white transition-all active:scale-110 duration-200" href="#">
+<span class="material-symbols-outlined">home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#cafd00] border-t-4 border-[#cafd00] pt-2 active:scale-110 duration-200" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#484848] pt-2 hover:text-white transition-all active:scale-110 duration-200" href="#">
+<span class="material-symbols-outlined">favorite</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#484848] pt-2 hover:text-white transition-all active:scale-110 duration-200" href="#">
+<span class="material-symbols-outlined">person</span>
+</a>
+</nav>
+</body></html>
